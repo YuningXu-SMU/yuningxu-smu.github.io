@@ -1,1 +1,1 @@
-# YuningXu.github.io
+# YuningXu-SMU.github.io
